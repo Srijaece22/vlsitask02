@@ -1,0 +1,27 @@
+[2026-12-18 11:43:21 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module and_gate_ctrl declared here: design.sv:1
+T01 reset=0 enable=0 a=0 b=0 expected=0 observed=0 PASS
+T02 reset=0 enable=0 a=0 b=1 expected=0 observed=0 PASS
+T03 reset=0 enable=0 a=1 b=0 expected=0 observed=0 PASS
+T04 reset=0 enable=0 a=1 b=1 expected=0 observed=0 PASS
+T05 reset=0 enable=1 a=0 b=0 expected=0 observed=0 PASS
+T06 reset=0 enable=1 a=0 b=1 expected=0 observed=0 PASS
+T07 reset=0 enable=1 a=1 b=0 expected=0 observed=0 PASS
+T08 reset=0 enable=1 a=1 b=1 expected=1 observed=1 PASS
+T09 reset=1 enable=0 a=0 b=0 expected=0 observed=0 PASS
+T10 reset=1 enable=0 a=0 b=1 expected=0 observed=0 PASS
+T11 reset=1 enable=0 a=1 b=0 expected=0 observed=0 PASS
+T12 reset=1 enable=0 a=1 b=1 expected=0 observed=0 PASS
+T13 reset=1 enable=1 a=0 b=0 expected=0 observed=0 PASS
+T14 reset=1 enable=1 a=0 b=1 expected=0 observed=0 PASS
+T15 reset=1 enable=1 a=1 b=0 expected=0 observed=0 PASS
+T16 reset=1 enable=1 a=1 b=1 expected=0 observed=0 PASS
+V01 normal: expected=1 observed=1
+V02 missing input_b: expected=x observed=x
+V03 reset priority: expected=0 observed=0
+Total errors in 16-row check: 0
+testbench.sv:35: $finish called at 19000 (1ps)
+Done

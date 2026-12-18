@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),out=1,out=1,PASS,sim_log.txt line V01
+T02,Missing or empty input (input_b unconnected / high-Z),out=x (undefined; not silently replaced),out=x,PASS,sim_log.txt line V02
+T03,Constraint violation (reset=1 with enable=1 a=1 b=1),out=0 (reset has priority),out=0,PASS,sim_log.txt line V03
